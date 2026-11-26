@@ -1,20 +1,14 @@
 <h1>
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" />
-  Hey, I'm Diogo.
+  Hi, I'm Diogo
 </h1>
 
-<img align="right" alt="coding" width="340" src="https://media.giphy.com/media/3ohzdKvLT1DxFxhZAI/giphy.gif" />
+I'm a master's student in **Network and Information Systems Engineering** at the University of Porto. I'm mainly interested in computer networks, cybersecurity and backend development.
 
-I'm a master's student in **Network and Information Systems Engineering** at the University of Porto, mostly hanging around networks and cybersecurity.
+- 📫 [diogo.valverde34@gmail.com](mailto:diogo.valverde34@gmail.com)
+- 🔗 [LinkedIn](https://linkedin.com/in/diogo-valverde/)
 
-I like figuring out how machines talk to each other, and making sure nobody's listening who shouldn't be. I'm proud to say that **I usually get the firewall rules right on the first try.** Usually.
-
-When I'm not staring at a terminal, you'll probably find me [o que gostas de fazer].
-
-- 📫 Reach me at [diogo.valverde34@gmail.com](mailto:diogo.valverde34@gmail.com)
-- 🔗 Or on [LinkedIn](https://linkedin.com/in/diogo-valverde/)
-
-<br clear="right" />
+<br/>
 
 **Languages and tools**
 
