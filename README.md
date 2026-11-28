@@ -3,7 +3,7 @@
   Hi, I'm Diogo
 </h1>
 
-I'm a master's student in **Network and Information Systems Engineering** at the University of Porto. I'm mainly interested in computer networks, cybersecurity and backend development.
+I'm a master's student in **Network and Information Systems Engineering** at the University of Porto.
 
 - 📫 [diogo.valverde34@gmail.com](mailto:diogo.valverde34@gmail.com)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/diogo-valverde-660087258/).
